@@ -6,7 +6,7 @@
 class GoDocsMcp < Formula
   desc "MCP server that serves local documents (PDF, Office, EPUB, text, images) to LLMs"
   homepage "https://github.com/drolosoft/go-docs-mcp"
-  version "1.5.0"
+  version "1.5.1"
   license "MIT"
 
   depends_on "pandoc"
@@ -15,21 +15,21 @@ class GoDocsMcp < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/drolosoft/go-docs-mcp/releases/download/v1.5.0/go-docs-mcp_1.5.0_darwin_arm64.tar.gz"
-      sha256 "a70b63d1ccd49dfda33cebc12bf5d3ee7ae04c4202df09dc5ff861bd0e8d3843"
+      url "https://github.com/drolosoft/go-docs-mcp/releases/download/v1.5.1/go-docs-mcp_1.5.1_darwin_arm64.tar.gz"
+      sha256 "13e1d5226a8242e0299fb1c0001d84311c883562c308e3158dca6a26c3db4d64"
     else
-      url "https://github.com/drolosoft/go-docs-mcp/releases/download/v1.5.0/go-docs-mcp_1.5.0_darwin_amd64.tar.gz"
-      sha256 "df09f27492ef5bcda5c80ba952fb313a145fb46cda338d5c4948a2ef6f85f74b"
+      url "https://github.com/drolosoft/go-docs-mcp/releases/download/v1.5.1/go-docs-mcp_1.5.1_darwin_amd64.tar.gz"
+      sha256 "47a3bda3b772bd42ec100b76a464382aa91800a079d1628d9a47d6839df7c76e"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/drolosoft/go-docs-mcp/releases/download/v1.5.0/go-docs-mcp_1.5.0_linux_arm64.tar.gz"
-      sha256 "d7072c342da3e68bbdc1d41f93ae8c95e854dc596b448ec1255907966dc45aee"
+      url "https://github.com/drolosoft/go-docs-mcp/releases/download/v1.5.1/go-docs-mcp_1.5.1_linux_arm64.tar.gz"
+      sha256 "8ee71ac48035b28f482cc5b23fbace873df8b296a86c8b6efa2d453867493d5c"
     else
-      url "https://github.com/drolosoft/go-docs-mcp/releases/download/v1.5.0/go-docs-mcp_1.5.0_linux_amd64.tar.gz"
-      sha256 "6236a3c577d0e21f9805efa3d8de6d41c695d229bcaab3e216b76c7a722f3136"
+      url "https://github.com/drolosoft/go-docs-mcp/releases/download/v1.5.1/go-docs-mcp_1.5.1_linux_amd64.tar.gz"
+      sha256 "c55d02eaf2bb08875bf7e66acc923c1c188cb5d1d04b50839f9bd17fe859634b"
     end
   end
 
@@ -47,6 +47,6 @@ class GoDocsMcp < Formula
     JSON
     output = pipe_output("#{bin}/go-docs-mcp", "#{request.delete("\n")}\n", 0)
     assert_match '"name":"go-docs-mcp"', output
-    assert_match '"version":"1.5.0"', output
+    assert_match '"version":"1.5.1"', output
   end
 end
