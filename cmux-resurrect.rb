@@ -5,13 +5,13 @@
 class CmuxResurrect < Formula
   desc "Terminal workspace manager for cmux and Ghostty — save, restore, and template your workspaces"
   homepage "https://github.com/drolosoft/cmux-resurrect"
-  version "1.29.2"
+  version "1.30.0"
   license "MIT"
   depends_on :macos
 
   if Hardware::CPU.intel?
-    url "https://github.com/drolosoft/cmux-resurrect/releases/download/v1.29.2/cmux-resurrect_1.29.2_darwin_amd64.tar.gz"
-    sha256 "3490e8c23c1676f61b573620876fa139bce7f64a90679216a3c2992bdabf353c"
+    url "https://github.com/drolosoft/cmux-resurrect/releases/download/v1.30.0/cmux-resurrect_1.30.0_darwin_amd64.tar.gz"
+    sha256 "9f0112aa36e817a35adc9cb8a3fc8147659f800c942dfa7a6126f1f055ea0595"
 
     define_method(:install) do
       bin.install "crex"
@@ -22,8 +22,8 @@ class CmuxResurrect < Formula
     end
   end
   if Hardware::CPU.arm?
-    url "https://github.com/drolosoft/cmux-resurrect/releases/download/v1.29.2/cmux-resurrect_1.29.2_darwin_arm64.tar.gz"
-    sha256 "82ab4e01c7774848840f39f1f169c58d920d04928c0d06c7c0ce536b64c596a6"
+    url "https://github.com/drolosoft/cmux-resurrect/releases/download/v1.30.0/cmux-resurrect_1.30.0_darwin_arm64.tar.gz"
+    sha256 "21d91662ed07be2e1efff95eea51890afb7bbc96c51de0cc145c435c21f65284"
 
     define_method(:install) do
       bin.install "crex"
